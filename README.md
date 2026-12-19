@@ -1,6 +1,21 @@
 # Voice Assistant - EchoEats
 
 A powerful voice-enabled assistant for EchoEats food ordering application that allows users to navigate, search, filter, and order food using natural voice commands.
+## Screenshots
+### Login page
+<img width="975" height="500" alt="image" src="https://github.com/user-attachments/assets/6f521495-19ac-47db-959c-19dc40f8ddfa" />
+
+### Home page
+<img width="975" height="516" alt="image" src="https://github.com/user-attachments/assets/6cb42af8-795d-49b4-a021-8b29efd6353b" />
+
+### About us page
+<img width="975" height="563" alt="image" src="https://github.com/user-attachments/assets/08fdb8da-d25f-40a3-95ac-dd942761d085" />
+
+### Voice Assistant
+<img width="974" height="575" alt="image" src="https://github.com/user-attachments/assets/65f0433f-cfdb-4008-8f61-231debf91cf8" />
+
+### Contact us page
+<img width="975" height="301" alt="image" src="https://github.com/user-attachments/assets/b1aab2b1-c825-441f-beaa-9286280cb75d" />
 
 ## Features
 
